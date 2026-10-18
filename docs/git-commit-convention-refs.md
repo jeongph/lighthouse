@@ -51,8 +51,8 @@ The removed `inject` wasn't generaly useful for directives so there should be no
 ```
 feat: 유저 회원가입 기능 구현
 
-- OAuth 를 사용한 유저 회원가입 기능 추가
-- 회원 이메일 중복확인을 위한 함수 추가
+- OAuth를 사용한 유저 회원가입 기능 추가
+- 회원 이메일 중복 확인을 위한 함수 추가
 
 See EAB-10
 Closes #123, #101
@@ -63,7 +63,7 @@ Closes #123, #101
 ```
 fix: 유저 회원가입 버그 수정
 
-- 회원가입 시 모든 유저의 핸드폰 번호가 010-0000-0000 으로 수정되던 버그 수정
+- 회원가입 시 모든 유저의 핸드폰 번호가 010-0000-0000으로 수정되던 버그 수정
 
 See EAB-12
 Close #143
@@ -75,7 +75,7 @@ Close #143
 docs: `Users` table Create SQL 추가
 ```
 
-## 추가로 참고할만한 것들
+## 더 참고할 만한 자료
 
 - [Gitmoji 사용하기](https://treasurebear.tistory.com/70)
 - [좋은 git commit 메시지를 위한 영어 사전](https://blog.ull.im/engineering/2019/03/10/logs-on-git.html)

@@ -16,7 +16,7 @@
 
 ## 본문 구조
 
-Notion 블록 타입(heading, bulleted_list_item, numbered_list_item, divider)을 활용하여 가독성 좋게 구조화한다. paragraph 단독 사용을 지양한다.
+Notion 블록 타입(heading, bulleted_list_item, numbered_list_item, divider)을 써서 읽기 좋게 구조화한다. paragraph만 쓰는 것은 피한다.
 
 ### 1) 배경 및 목적
 - 왜 이 작업이 필요했는지 (문제 상황, 요구사항)
@@ -53,6 +53,6 @@ Notion 블록 타입(heading, bulleted_list_item, numbered_list_item, divider)�
 `~/CLAUDE.md`의 "Notion 작업 히스토리 기록" 섹션에 정의된 API 호출 방식을 따른다.
 
 ### 주의사항
-- Notion rich_text는 2000자 제한 — 긴 내용은 섹션별로 나눠서 여러 번 PATCH
-- 특수문자(→, 따옴표 등) 인코딩 이슈 방지를 위해 JSON 파일로 작성 후 `@파일` 방식 사용
+- Notion rich_text는 2000자 제한이 있으므로, 긴 내용은 섹션별로 나눠 여러 번 PATCH
+- 특수문자(→, 따옴표 등)의 인코딩 문제를 막으려면 JSON 파일로 작성한 뒤 `@파일` 방식으로 전송
 - 한국어로 작성
